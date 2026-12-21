@@ -1,0 +1,61 @@
+# SPDX-FileCopyrightText: 2015 - 2026 Rime community
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: Debug APK (Android 13)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: "temurin"
+          java-version: 25
+          cache: "gradle"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools"
+
+      - name: Install Android SDK packages
+        run: |
+          sdkmanager --install \
+            "platforms;android-37.0" \
+            "build-tools;37.0.0" \
+            "ndk;29.0.14206865" \
+            "cmake;4.1.2"
+
+      # No QNN SDK on CI: disable DSP pre-packaging so sherpa-onnx
+      # is built CPU-only and packaged without libQnn*.so.
+      - name: Disable QNN DSP packaging (CPU build)
+        run: |
+          sed -i '/^qnnVariant=/d; /^qnnSdkRoot=/d' gradle.properties
+          grep -E '^qnn' gradle.properties || echo "QNN DSP packaging disabled for CPU build"
+
+      - name: Build debug APK
+        run: make debug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: lyraime-debug-android13
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
