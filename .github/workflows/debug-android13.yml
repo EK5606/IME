@@ -4,6 +4,9 @@
 
 name: Debug APK (Android 13)
 
+env:
+  CI_NAME: GitHub Actions
+
 on:
   workflow_dispatch:
   push:
