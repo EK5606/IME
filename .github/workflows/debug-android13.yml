@@ -51,7 +51,25 @@ jobs:
           grep -E '^qnn' gradle.properties || echo "QNN DSP packaging disabled for CPU build"
 
       - name: Build debug APK
-        run: make debug
+        shell: bash
+        run: |
+          set +e
+          make debug > build.log 2>&1
+          status=$?
+          if [ "$status" -ne 0 ]; then
+            tail -n 100 build.log
+            summary=$(grep -n -iE "error|fail|exception|could not|not found|no such|cannot|what went wrong" build.log | tail -n 8 | tr '\n' ' ' | cut -c1-900)
+            echo "::error title=Build failed (exit $status)::$summary"
+            exit "$status"
+          fi
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          if-no-files-found: ignore
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
