@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ SPDX-FileCopyrightText: 2015 - 2025 Rime community
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<resources xmlns:xliff="urn:oasis:names:en:xliff:document:1.2">
+    <!-- Input Method Platform Tittle  -->
+    <string name="app_name_release">LyraIME</string>
+    <string name="app_name_debug">LyraIME (Debug)</string>
+    <!-- Preference settings -->
+    <string name="qq_group_lyraime">LyraIME QQ group</string>
+    <string name="qq_group_1">Trime QQ group 1</string>
+    <string name="qq_group_2">Trime QQ group 2</string>
+    <string name="rime_qq_group">RIME QQ group</string>
+    <string name="librime_version">RIME version</string>
+    <string name="opencc_version">OpenCC version</string>
+    <string name="sherpa_onnx_version">Sherpa-Onnx version</string>
+    <string name="current_version">Current version</string>
+    <string name="license">License</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="build_info_format">Builder: %1$s\nBuild Git Hash: %2$s\nBuild Time: %3$s</string>
+    <string name="selected_theme">Themes</string>
+    <string name="selected_theme_summary">Select desired theme</string>
+    <string name="normal_mode_color">Colors</string>
+    <string name="normal_mode_color_summary">Select desired color</string>
+    <string name="reset">Reset</string>
+    <string name="reset_hint">Overwrite the same files in shared directory with default built-in assets</string>
+    <string name="backup_and_restore">Backup &amp; Restore</string>
+    <string name="backup_hint">Backup preferences, clipboard, collection, custom tasks, and input statistics data</string>
+    <string name="restore_hint">Restore data from backup file</string>
+    <string name="backup_success">Backup succeeded!</string>
+    <string name="backup_failure">Backup failed!</string>
+    <string name="restore_success">Restore succeeded!</string>
+    <string name="restore_failure">Restore failed!</string>
+    <string name="backup_file_invalid">Invalid backup file!</string>
+    <string name="backup_version_too_new">Backup version is too new!</string>
+    <string name="select_backup_items">Select items to backup</string>
+    <string name="preferences">Preferences</string>
+    <string name="clipboard_data">Clipboard Data</string>
+    <string name="collection_data">Collection Data</string>
+    <string name="custom_tasks_data">Custom Tasks Data</string>
+    <string name="input_stats_data">Input Statistics</string>
+    <string name="custom_tasks_exclude_rules">Exclude rules</string>
+    <string name="custom_tasks_exclude_hint">Enter file patterns (one per line, regex supported). Matching files will be skipped during deploy.</string>
+    
+    <string name="select_restore_items">Select items to restore</string>
+    <string name="sound_on_keypress">Sound on key press</string>
+    <string name="sound_volume">Sound volume on key press</string>
+    <string name="vibrate_on_key_press">Vibrate on key press</string>
+    <string name="vibrate_on_key_release">Vibrate on key release</string>
+    <string name="vibrate_on_key_repeat">Vibrate on key repeat</string>
+    <string name="vibration_duration">Vibration duration on key press</string>
+    <string name="vibration_amplitude">Vibration amplitude on key press</string>
+    <string name="speak_on_keypress">Voice on key press</string>
+    <string name="speak_on_commit">Voice on commit</string>
+    <string name="key_long_press_timeout">Long key press delay</string>
+    <string name="key_repeat_interval">Key repeat interval</string>
+    <string name="popup_on_key_press">Popup on key press</string>
+    <string name="expand_keypress_area_to_edge">Expand keypress area to edge</string>
+    <string name="use_soft_cursor">Use soft cursor (^) in preedit</string>
+    <string name="deploy">Deploy</string>
+    <string name="sync_user_data_immediately">Sync user data immediately</string>
+    <string name="reset_success">Reset Succeeded!</string>
+    <string name="reset_failure">Reset Failed!</string>
+    <string name="deploy_progress">Deploying…</string>
+    <string name="other_ime">Other IMEs</string>
+    <string name="ui_mode">UI mode</string>
+    <string name="advanced">Advanced</string>
+    <string name="user_data_dir">User directory</string>
+    <string name="periodic_background_sync">Periodic background sync</string>
+    <string name="periodic_background_sync_status">Last: %1$s (%2$s)</string>
+    <string name="effects">Effects</string>
+    <string name="show_app_icon">Show app icon in launcher</string>
+    <string name="only_available_on_some_roms">This option is only available on some ROMs</string>
+    <string name="default_">Default</string>
+    <string name="clipboard_limit">Clipboard history limit</string>
+    <string name="clipboard_compare_rules">Clipboard compare rules</string>
+    <string name="clipboard_output_rules">Clipboard output rules</string>
+    <string name="clipboard_extract_rules">Clipboard extract rules</string>
+    <string name="clipboard_rules_count">%d pattern(s)</string>
+    <string name="extract">Extract</string>
+    <string name="no_extraction_results">No matching content found</string>
+    <string name="select_extracted_content">Select extracted content</string>
+    <string name="clipboard_suggestion">Show clipboard suggestions</string>
+    <string name="clipboard_suggestion_timeout">Clipboard suggestion timeout</string>
+    <string name="deploy_finish">Deploy finish</string>
+    <string name="open_source_licenses">Open Source Licenses</string>
+    <string name="system_default">System default</string>
+    <string name="key_swipe_travel">Min travel for gesture</string>
+    <string name="trime_app_slogan">Rimes with Your Keystrokes on Android</string>
+    <string name="external_storage_permission_not_available">External storage permission is not available</string>
+    <string name="external_storage_permission_granted">External storage permission is granted</string>
+    <string name="external_storage_permission_denied">External storage permission was denied, deployment or reading schemas and config may not be available</string>
+    <string name="custom_sound_effect_name">Custom key Sound Effect</string>
+    <string name="setup__next">Next</string>
+    <string name="done">Done</string>
+    <string name="setup__enable_ime_hint">Enable <b>LyraIME</b> in Language and input settings</string>
+    <string name="setup__select_ime_hint">Select <b>LyraIME</b> as your default input method</string>
+    <string name="setup__enable_ime">Enable Input Method</string>
+    <string name="setup__select_ime">Select Input Method</string>
+    <string name="setup__prev">Prev</string>
+    <string name="setup__notify_hint">Finish setting up the keyboard</string>
+    <string name="setup__step_one">Step 1</string>
+    <string name="setup__step_two">Step 2</string>
+    <string name="setup__skip">Skip</string>
+    <string name="setup__skip_hint">"Do you want to skip the setup wizard? "</string>
+    <string name="setup__skip_hint_yes">OK, thanks</string>
+    <string name="setup__skip_hint_no">No, please leave me here</string>
+    <string name="follow_system_day_night_color">Follow system day/night color</string>
+    <string name="hook_ctrl_a">Hook Ctrl+A</string>
+    <string name="hook_ctrl_cv">Hook Ctrl+C/V/X</string>
+    <string name="hook_ctrl_lr">Hook Ctrl+Left/Right</string>
+    <string name="hook_ctrl_zy">Hook Ctrl+Z/Y</string>
+    <string name="key_swipe_velocity">The speed of triggering the button swipe gesture (the distance/velocity is sufficient)</string>
+    <string name="build_info">Build Info</string>
+    <string name="telegram">Telegram</string>
+    <string name="quick_bar">Quick bar</string>
+    <string name="copy_done">Copied to clipboard!</string>
+    <string name="hook_shift_space">Ignore Shift locked for Space</string>
+    <string name="test_input">Test input</string>
+    <string name="test_input_panel_title">Test Input</string>
+    <string name="collapse_test_input">Collapse</string>
+    <string name="hide_test_input">Close</string>
+    <string name="input_type_text">Text</string>
+    <string name="input_type_number">Number</string>
+    <string name="input_type_password">Password</string>
+    <string name="input_type_phone">Phone</string>
+    <string name="input_type_email">Email</string>
+    <string name="input_type_url">URL</string>
+    <string name="text">Text</string>
+    <string name="number">Number</string>
+    <string name="password">Password</string>
+    <string name="type_text">Type text</string>
+    <string name="type_number">Type number</string>
+    <string name="type_password">Type password</string>
+    <string name="hook_shift_num">Ignore Shift locked for 0–9</string>
+    <string name="hook_shift_symbol">Ignore Shift locked for Symbol keys</string>
+    <string name="hook_shift_arrow">Keep Shift locked for Arrow keys</string>
+    <string name="exception_logcat_created">Logcat process is already created</string>
+    <string name="app_crash">Application crashed</string>
+    <string name="app_crash_message">Sorry, but we bring you some logs to investigate.</string>
+    <string name="real_time_logs">Real-time logs</string>
+    <string name="real_time_logs_clear">Clear All Logs</string>
+    <string name="real_time_logs_confirm">Do you want to clear all Logs? (This action cannot be undone)</string>
+    <string name="crash_logs">Crash logs</string>
+    <string name="clear">Clear Screen</string>
+    <string name="export">Export</string>
+    <string name="scroll_to_bottom">Jump to Bottom</string>
+    <string name="developer">Developer</string>
+    <string name="profile_and_synchronization">Profile and Synchronization</string>
+    <string name="virtual_keyboard">Virtual Keyboard</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="input_statistics">Input statistics</string>
+    <string name="input_statistics_summary">Record keyboard and voice input statistics locally. Nothing is uploaded.</string>
+    <string name="stats_keyboard_category">Keyboard input</string>
+    <string name="stats_input_total">Total input</string>
+    <string name="stats_today_input">Today\'s input</string>
+    <string name="stats_speed">Typing speed</string>
+    <string name="stats_active_days">Days with input</string>
+    <string name="stats_length_category">Phrase length distribution</string>
+    <string name="stats_bucket_single">Single character</string>
+    <string name="stats_bucket_two">Two characters</string>
+    <string name="stats_bucket_three">Three characters</string>
+    <string name="stats_bucket_four">Four characters</string>
+    <string name="stats_bucket_more">More than four characters</string>
+    <string name="stats_voice_category">Voice recognition</string>
+    <string name="stats_voice_builtin">Built-in voice input</string>
+    <string name="stats_voice_aidl">AIDL voice input</string>
+    <string name="stats_schema_category">Rime schemas</string>
+    <string name="stats_data_category">Data</string>
+    <string name="stats_empty_value">—</string>
+    <string name="stats_input_total_summary">%1$s characters / %2$s times</string>
+    <string name="stats_speed_value">%1$s characters/min</string>
+    <string name="stats_days_value">%1$s days</string>
+    <string name="stats_bucket_summary">%1$s characters (%2$s times) / %3$s%%</string>
+    <string name="stats_voice_summary">%1$s times / %2$s characters (today %3$s times / %4$s characters)</string>
+    <string name="stats_schema_summary">%1$s times / %2$s characters · last used %3$s</string>
+    <string name="stats_no_schema_data">No schema data yet</string>
+    <string name="stats_clear">Clear input statistics</string>
+    <string name="stats_clear_summary">Delete all recorded input statistics</string>
+    <string name="stats_clear_confirm">This will delete all recorded input statistics. This action cannot be undone.</string>
+    <string name="stats_cleared">Input statistics cleared</string>
+    <string name="theme">Keyboard Style</string>
+    <string name="floating_keyboard">Floating Keyboard</string>
+    <string name="floating_sync_input">Floating sync input box</string>
+    <string name="floating_sync_input_summary">Show and edit the target field content above the floating keyboard</string>
+    <string name="about">About</string>
+    <string name="storage">Storage</string>
+    <string name="maintenance">Maintenance</string>
+    <string name="loading">Loading</string>
+    <string name="success">success</string>
+    <string name="failure">failure</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="collect">Collect</string>
+    <string name="clip_edit_text_hint">Edit text here</string>
+    <string name="ask_to_delete_all">Delete All?</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="licenses_of_third_party_libraries">Licenses of third-party libraries</string>
+    <string name="clipboard">Clipboard</string>
+    <string name="collection">Collection</string>
+    <string name="add_to_collection">Add to collection</string>
+    <string name="simple_key_unpin">Unpin</string>
+    <string name="simple_key_pin">Pin</string>
+    <string name="delete_all">Delete all</string>
+    <string name="disable">Disable</string>
+    <string name="a_regular_expression_per_line">A regular expression per line</string>
+    <string name="custom_sound_effect_enabled">Use custom key sound</string>
+    <string name="enable_landscape_mode">Enable Landscape Mode</string>
+    <string name="auto_float_landscape">Auto-float in landscape</string>
+    <string name="split_space_percent">Auto Split Keyboard Space Ratio</string>
+    <string name="setup__step_three">Setup 3</string>
+    <string name="setup__request_permission_hint">Currently LyraIME requests storage permissions to access its configuration and allow users to modify easily.</string>
+    <string name="setup__request_permission">Request storage permission</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="notification_permission_title">No Notification Permission</string>
+    <string name="notification_permission_message">Without the permission to post notifications, we are not able to notify you when some time-consuming operations are done.</string>
+    <string name="rime_daemon">Rime Daemon</string>
+    <string name="restarting_rime">Restarting Rime</string>
+    <string name="select_current_schema">Select current schema</string>
+    <string name="enable_schemata">Enable schemata</string>
+    <string name="no_schema_to_select">Currently there is no schema to select. Please go to enable schemata from the available list.</string>
+    <string name="select_schemata">Select schemata</string>
+    <string name="packages_title">Packages</string>
+    <string name="package_rename">Rename</string>
+    <string name="package_confirm_delete">Delete package \"%1$s\"? This will also remove all its data.</string>
+    <string name="package_deleted">Deleted</string>
+    <string name="no_schema_to_enable">No schema to enable. Make sure you have prelude and schema files in the user directory.</string>
+    <string name="no_items">No items available.</string>
+    <string name="schemata">Schemata</string>
+    <string name="navbar_background">Navigation bar background</string>
+    <string name="no_theme_to_select">Currently there is no theme to select.</string>
+    <string name="keyboard_layout">Layout (Preview)</string>
+    <string name="keyboard_layout_summary">Browse and switch layouts</string>
+    <string name="no_keyboard_to_select">No layouts available.</string>
+    <string name="no_color_to_select">Currently there is no color scheme to select.</string>
+    <string name="no_effect_to_select">Currently there is no key sound effect to select.</string>
+    <string name="setup_channel">Setup Wizard</string>
+    <string name="forget_this_word">Forget this word</string>
+    <string name="synchronization">Synchronization</string>
+    <string name="periodic_background_sync_time">Sync time</string>
+    <string name="candidates_window">Candidates Window</string>
+    <string name="show_candidates_window">Show candidates window</string>
+    <string name="general">General</string>
+    <string name="composing_text">Composing text</string>
+    <string name="commit_text_preview">Commit text preview</string>
+    <string name="raw_input">Raw input</string>
+    <string name="inline_preedit_mode">Inline preedit mode</string>
+    <string name="depends_on_input_device">Depends on input device</string>
+    <string name="always_show">Always show</string>
+    <string name="follow_cursor">Follow cursor</string>
+    <string name="bottom_left">Bottom left</string>
+    <string name="bottom_right">Bottom right</string>
+    <string name="top_left">Top left</string>
+    <string name="top_right">Top right</string>
+    <string name="candidates_window_position">Candidates window position</string>
+    <string name="disable_window_on_landscape">Temporarily disable in landscape</string>
+    <string name="deploy_failure">Deploy failure</string>
+    <string name="view_deploy_failure_log">Deploy failure. Click here to view error log.</string>
+    <string name="hide_input_bar">Hide input bar</string>
+    <string name="navbar_bkg_none">No background</string>
+    <string name="navbar_bkg_color_only">Follow keyboard color</string>
+    <string name="navbar_bkg_full">Keyboard background image</string>
+    <string name="undo">Undo</string>
+    <string name="added_x">Added %1$s</string>
+    <string name="removed_x">Removed %1$s</string>
+    <string name="added_n_items">Added %1$d item(s)</string>
+    <string name="removed_n_items">Removed %1$d item(s)</string>
+    <string name="candidates_layout">Candidate list layout</string>
+    <string name="automatic">Automatic</string>
+    <string name="horizontal">Horizontal</string>
+    <string name="vertical">Vertical</string>
+    <string name="vertical_reverse">Reversed vertical candidates</string>
+    <string name="ascii_switch_tips">Show tips when switching ASCII mode</string>
+    <string name="key_double_tap_timeout">Key double tap timeout</string>
+    <string name="key_slide_step_size">Step size for key sliding</string>
+    <string name="horizontal_candidate_style">Horizontal candidate style</string>
+    <string name="horizontal_candidate_never_fill">Never fill width</string>
+    <string name="horizontal_candidate_auto_fill">Fill width on demand</string>
+    <string name="horizontal_candidate_always_fill">Always fill width</string>
+    <string name="max_span_count">Maximum candidates per row</string>
+    <string name="user_dictionary">User dictionary</string>
+    <string name="import_">Import</string>
+    <string name="import_error">Import error</string>
+    <string name="import_n_entries">Imported %1$d entry(-ies)</string>
+    <string name="exported_n_entries">Exported %1$d entry(-ies)</string>
+    <string name="backed_up_x_to_sync_dir">Backed up %1$s to sync dir</string>
+    <string name="restored_from_x">Restored from %1$s</string>
+    <string name="backup">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="restart_app">Restart App</string>
+    <string name="restart_app_hint">Some settings may not take effect until the app is restarted. Would you like to restart now?</string>
+    <string name="restart">Restart</string>
+    <string name="clipboard_listening">Clipboard listening</string>
+    <string name="clipboard_listening_enable_title">Clipboard listening is disabled</string>
+    <string name="clipboard_listening_enable_hint">Enable clipboard listening to start recording clipboard history.</string>
+    <string name="clipboard_empty_title">Clipboard is empty</string>
+    <string name="clipboard_empty_hint">Copy some text to get started.</string>
+    <string name="clipboard_category_all">All</string>
+    <string name="clipboard_category_favorites">Favorites</string>
+    <string name="clipboard_category_local">Local</string>
+    <string name="clipboard_category_media">Media</string>
+    <string name="clipboard_category_remote">Remote</string>
+    <string name="clipboard_entry_file">File</string>
+    <string name="clipboard_entry_file_named">%s</string>
+    <string name="clipboard_screenshot_watch">Screenshot clipboard</string>
+    <string name="clipboard_screenshot_watch_summary">Automatically copy screenshots to clipboard</string>
+    <string name="clipboard_screenshot_permission_denied">Media access permission not granted</string>
+    <string name="clipboard_mask_sensitive">Mask sensitive text</string>
+    <string name="clipboard_sensitive_keywords">Sensitive content keywords</string>
+    <string name="num_items_deleted">%d item(s) deleted</string>
+    <string name="delete_all_done">All items deleted</string>
+    <string name="image_copied_to_clipboard">Image copied to clipboard</string>
+    <string name="image_paste_failed">Image paste failed!</string>
+    <string name="delete_all_except_pinned">Delete all items except pinned</string>
+    <string name="delete_all_pinned_items">Delete all items including pinned</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="view_image">View image</string>
+    <string name="open_link">Open link</string>
+    <string name="split_words">Split words</string>
+    <string name="search">Search</string>
+    <string name="clipboard_search_hint">Search clipboard…</string>
+    <string name="clipboard_search">Search</string>
+    <string name="clipboard_search_no_results">No results found</string>
+    <string name="clipboard_search_clear">Clear search</string>
+    <string name="clipboard_select">Select</string>
+    <string name="clipboard_selected_count">%d selected</string>
+    <string name="clipboard_delete_selected">Delete selected</string>
+    <string name="clipboard_exit_select">Cancel</string>
+    <string name="clipboard_confirm_delete_selected">Delete %d selected item(s)?</string>
+    <string name="clipboard_return_after_paste">Return after pasting</string>
+    <string name="sync_clipboard">Sync Clipboard</string>
+    <string name="sync_clipboard_enabled">Enable sync clipboard</string>
+    <string name="sync_clipboard_enabled_summary">Sync clipboard text and files with a SyncClipboard server</string>
+    <string name="sync_clipboard_server_base">Server URL</string>
+    <string name="sync_clipboard_username">Username</string>
+    <string name="sync_clipboard_password">Password</string>
+    <string name="sync_clipboard_auto_pull">Auto pull</string>
+    <string name="sync_clipboard_auto_pull_summary">Automatically pull clipboard content from server</string>
+    <string name="sync_clipboard_pull_interval">Pull interval</string>
+    <string name="sync_clipboard_webdav_remote_path">WebDAV Remote path</string>
+    <string name="sync_clipboard_server_type">Server type</string>
+    <string name="sync_clipboard_server_type_syncclipboard">SyncClipboard</string>
+    <string name="sync_clipboard_server_type_webdav">WebDAV</string>
+    <string name="sync_clipboard_server_type_s3">S3</string>
+    <string name="sync_clipboard_pulled_toast">Clipboard synced</string>
+    <string name="sync_clipboard_upload_success_toast">Clipboard uploaded</string>
+    <string name="sync_clipboard_upload_failed_toast">Upload failed: %s</string>
+    <string name="sync_clipboard_file_received_toast">File received: %s</string>
+    <string name="source_code">Source code</string>
+    <string name="git_repo">Git repository</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="never">Never</string>
+    <string name="landscape_only">Landscape only</string>
+    <string name="wide_or_landscape">Wide or landscape</string>
+    <string name="always">Always</string>
+    <string name="asrkb_aidl_voice_input">BiBi Keyboard AIDL voice input</string>
+    <string name="asrkb_aidl_voice_input_summary">Enable voice recognition via BiBi Keyboard (AIDL). Enable "External IME link (AIDL)" in BiBi Keyboard first.</string>
+    <string name="asrkb_err_service_not_found">BiBi Keyboard service not found (Pro/Open-source)</string>
+    <string name="asrkb_err_connect_failed">Failed to connect to BiBi Keyboard service</string>
+    <string name="asrkb_err_busy">Voice service is busy. Please try again.</string>
+    <string name="asrkb_err_feature_disabled">Enable "External IME link (AIDL)" in BiBi Keyboard.</string>
+    <string name="asrkb_client_need_mic_permission">Microphone permission is required for voice input.</string>
+    <string name="asrkb_err_audio_record_failed">Failed to initialize audio recording. Microphone may be in use by another app.</string>
+    <string name="asrkb_err_unsupported">Current vendor does not support external PCM input.</string>
+    <string name="asrkb_err_start_failed_with_code">Failed to start session (code %1$d)</string>
+    <string name="asrkb_err_service_error_with_code">Voice service error (code %1$d)</string>
+    <string name="builtin_voice_input">Built-in voice input</string>
+    <string name="preferred_voice_input">Preferred voice input</string>
+    <string name="no_voice_input_installed">No voice input installed</string>
+    <string name="voice_animation_style">Voice animation</string>
+    <string name="voice_animation_particle">Particle ring</string>
+    <string name="voice_sensitivity">Voice Sensitivity</string>
+    <string name="voice_animation_sphere">Sphere ripple</string>
+    <string name="local_voice_settings">Local voice settings</string>
+    <string name="voice_model_missing_title">Voice model required</string>
+    <string name="voice_model_missing_message">Built-in voice recognition requires model files. Download or select a ZIP file containing the model.</string>
+    <string name="voice_model_not_initialized">Voice model not installed. Please download in Voice Input settings.</string>
+    <string name="voice_model_download_action">"Download voice model online "</string>
+    <string name="voice_model_import_action">Import voice model locally</string>
+    <string name="voice_model_delete_action">Delete voice model</string>
+    <string name="voice_model_delete_title">Delete voice model</string>
+    <string name="voice_model_delete_message">The current voice model will be deleted and must be re-downloaded. Delete?</string>
+    <string name="voice_model_deleted">Voice model deleted</string>
+    <string name="voice_model_download">Download</string>
+    <string name="voice_model_select_file">Select file</string>
+    <string name="voice_model_downloading">Downloading voice model…</string>
+    <string name="voice_model_importing">Importing voice model…</string>
+    <string name="voice_model_verifying">Verifying checksum…</string>
+    <string name="voice_model_extracting">Extracting model files…</string>
+    <string name="voice_model_initializing">Initializing voice engine…</string>
+    <string name="voice_model_download_failed">Download failed: %s</string>
+    <string name="voice_model_verification_failed">SHA256 verification failed</string>
+    <string name="voice_model_extract_failed">Failed to extract model files: %s</string>
+    <string name="voice_engine_loaded">Voice engine loaded in %dms</string>
+    <string name="voice_engine_reloading">Voice engine reloading…</string>
+    <string name="voice_engine_reloaded">Voice engine reloaded in %dms</string>
+    <string name="voice_model_installed">Voice model installed successfully</string>
+    <string name="voice_model_exists_title">Voice model already exists</string>
+    <string name="voice_model_exists_re_download">The voice model is already installed. Download again?</string>
+    <string name="voice_model_exists_re_import">The voice model is already installed. Import again?</string>
+    <string name="voice_qnn_unsupported_toast">QNN acceleration is not supported on this device.</string>
+    <string name="voice_qnn_fallback_cpu_toast">QNN acceleration is unavailable, switched to CPU mode.</string>
+    <string name="voice_engine_init_failed">Failed to initialize the voice engine. Please check the model files.</string>
+    <string name="voice_backend_qnn">QNN acceleration</string>
+    <string name="voice_backend_cpu">CPU mode</string>
+    <string name="voice_model_not_enough_space">Not enough storage space for the voice model (about 1.3 GB required).</string>
+    <string name="voice_model_wrong_backend">The imported model does not match the current acceleration mode.</string>
+    <string name="voice_model_download_action_reinstall">Re-download voice model</string>
+    <string name="voice_model_status_installed">Installed</string>
+    <string name="voice_model_status_not_installed">Not installed</string>
+    <string name="voice_chunk_size">Chunk size</string>
+    <string name="voice_chunk_size_160">160ms (low latency)</string>
+    <string name="voice_chunk_size_480">480ms (recommended)</string>
+    <string name="voice_chunk_size_960">960ms</string>
+    <string name="voice_chunk_size_1920">1920ms (high accuracy)</string>
+    <string name="inline_suggestions">Show inline autofill suggestions</string>
+    <string name="update_config">Update config</string>
+    <string name="share">Share</string>
+    <string name="word_segment">Word segment</string>
+    <string name="liquid_symbol_panel">Symbol Panel</string>
+    <string name="star_success">Star success</string>
+    <string name="ignore_system_gesture_insets">Ignore system gesture insets</string>
+    <string name="custom_gesture_inset_height">Custom gesture inset height</string>
+    <string name="custom_gesture_inset_height_summary">0 = use system value</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="custom_deploy_add">Add Directory</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="custom_title">Custom Update</string>
+    <string name="custom_desc">Select and batch execute, or expand individual configs. Local files and remote URLs supported.</string>
+    <string name="custom_batch_queue">Pending Queue</string>
+    <string name="custom_batch_execute">Batch Execute</string>
+    <string name="custom_no_tasks">No custom tasks. Tap below to add one.</string>
+    <string name="custom_add_task">Add Custom Task</string>
+    
+    <string name="custom_task_alias">Task Alias</string>
+    <string name="custom_url_or_path">URL or Absolute Path (.zip)</string>
+    <string name="custom_target_path">Target Path</string>
+    <string name="custom_must_decompress">Decompress</string>
+    
+    <string name="custom_delete_task_confirm">Delete this task?</string>
+    <string name="custom_delete_path_confirm">Remove this path?</string>
+    <string name="custom_execute_task">Execute</string>
+    <string name="custom_batch_delete">Batch Delete</string>
+    <string name="custom_batch_delete_confirm">Confirm deletion of %d selected task(s)?</string>
+    
+    
+    
+    
+    
+    
+    <string name="custom_default_name">Unnamed Task</string>
+    <string name="custom_default_short">Unnamed</string>
+    <string name="custom_hint_task_name">e.g. rime-ice</string>
+    <string name="custom_hint_url">https://… or /storage/…</string>
+    
+    
+    
+    
+    
+    
+    <string name="custom_default">Default</string>
+    <string name="custom_granted">Granted</string>
+    
+    
+    
+    <string name="custom_dl_network_error">Network error</string>
+    <string name="custom_dl_fetch_failed">Fetch failed: %s</string>
+    <string name="custom_dl_reading_local">Reading local file…</string>
+    <string name="custom_dl_local_done">Local read complete</string>
+    
+    
+    
+    <string name="custom_dl_progress_line">%1$s\n%2$s</string>
+    
+    
+    <string name="custom_dl_extracting">Extracting…</string>
+    <string name="custom_dl_copying">Copying file…</string>
+    <string name="custom_dl_auth_expired">Authorization expired</string>
+    <string name="custom_dl_saf_denied">SAF access denied</string>
+    <string name="custom_dl_all_failed">All failed</string>
+    <string name="custom_dl_partial">Partial complete</string>
+    <string name="custom_dl_done">Extraction complete</string>
+    <string name="custom_dl_copied">Copy complete</string>
+    <string name="custom_dl_extract_failed">Extraction failed: %s</string>
+    <string name="custom_dl_dir_locked">System locked directory: %s</string>
+    <string name="custom_dl_file_conflict">File conflict, cannot create: %s</string>
+    <string name="custom_dl_file_stream_busy">File stream busy, write denied: %s</string>
+    <string name="custom_dl_failed_item" formatted="false">%s(%s)</string>
+    <string name="app_data_folder">App data folder</string>
+    <string name="app_data_folder_summary">Open the app\'s data directory in file manager</string>
+    <string name="webdav_sync">WebDAV Sync</string>
+    <string name="webdav_enabled">Enable WebDAV sync</string>
+    <string name="webdav_url">Server URL</string>
+    <string name="webdav_username">Username</string>
+    <string name="webdav_password">Password</string>
+    <string name="webdav_sync_now">Sync now</string>
+    <string name="webdav_sync_success">WebDAV sync succeeded</string>
+    <string name="webdav_sync_failure">WebDAV sync failed: %s</string>
+    <string name="webdav_sync_hint">Sync user data via WebDAV server</string>
+    <string name="webdav_test_connection">Test connection</string>
+    <string name="webdav_test_success">Connection successful</string>
+    <string name="webdav_test_failure">Connection failed: %s</string>
+    <string name="webdav_sync_direction">Sync direction</string>
+    <string name="webdav_push">Upload to server</string>
+    <string name="webdav_pull">Download from server</string>
+    <string name="webdav_invalid_url">Invalid server URL</string>
+    <string name="webdav_connecting">Connecting to WebDAV server…</string>
+    <string name="webdav_remote_path">WebDAV Remote path</string>
+
+    <!-- One-hand keyboard -->
+    <string name="one_handed_keyboard">One-handed Keyboard</string>
+
+    <!-- Text Editor -->
+    <string name="text_editor_title">Text Editor</string>
+    <string name="text_editor_edit_user_files">Edit User Files</string>
+    <string name="text_editor_parent_directory">..</string>
+    <string name="text_editor_empty_directory">(empty directory)</string>
+    <string name="text_editor_binary_file_unsupported">Binary file not supported</string>
+    <string name="text_editor_file_too_large">File too large: %1$s</string>
+    <string name="text_editor_error_open_file">Cannot open: %1$s</string>
+    <string name="text_editor_error_save_file">Failed to save: %1$s</string>
+    <string name="text_editor_saved">Saved</string>
+    <string name="text_editor_unsaved_changes">Unsaved changes</string>
+    <string name="text_editor_confirm_discard_changes">Discard your unsaved edits?</string>
+    <string name="text_editor_discard_changes">Discard</string>
+    <string name="text_editor_save">Save</string>
+    <string name="text_editor_undo">Undo</string>
+    <string name="text_editor_redo">Redo</string>
+    <string name="text_editor_rename">Rename</string>
+    <string name="text_editor_renamed">Renamed</string>
+    <string name="text_editor_rename_failed">Failed to rename: %1$s</string>
+    <string name="text_editor_delete">Delete</string>
+    <string name="text_editor_deleted">Deleted</string>
+    <string name="text_editor_delete_failed">Failed to delete: %1$s</string>
+    <string name="text_editor_confirm_delete">Delete \"%1$s\"?</string>
+    <string name="text_editor_find_replace">Find / Replace</string>
+    <string name="text_editor_find">Find</string>
+    <string name="text_editor_replace_with">Replace with</string>
+    <string name="text_editor_replace_one">Replace</string>
+    <string name="text_editor_replace_all_button">All</string>
+    <string name="text_editor_find_prev">Previous match</string>
+    <string name="text_editor_find_next">Next match</string>
+    <string name="text_editor_search_close">Close search</string>
+    <string name="text_editor_no_matches">No matches</string>
+    <string name="text_editor_word_wrap">Word wrap</string>
+    <string name="text_editor_show_whitespace">Show whitespace</string>
+    <string name="text_editor_tab_inserts_spaces">Tab inserts spaces</string>
+    <string name="text_editor_plain_mode">plain mode</string>
+    <string name="text_editor_editor_options">Options</string>
+    <string name="text_editor_tab_width">Tab width</string>
+    <string name="text_editor_tab_width_hint">Number of columns a tab character occupies (1–16).</string>
+    <string name="text_editor_font_size">Font size</string>
+    <string name="text_editor_font_size_hint">Editor font size in sp (10–24).</string>
+    <string name="text_editor_font_fallback">Font fallback</string>
+    <string name="text_editor_font_fallback_hint">Drag to reorder. The first enabled font is primary; missing glyphs fall through to the next.</string>
+    <string name="text_editor_font_fallback_empty">No fonts imported yet. Imported fonts are stored in the app\'s private data directory.</string>
+    <string name="text_editor_import_font">Import font…</string>
+    <string name="text_editor_remove_font">Remove</string>
+    <string name="text_editor_confirm_remove_font">Remove \"%1$s\"?</string>
+    <string name="text_editor_invalid_font_file">Not a valid font file</string>
+    <string name="text_editor_font_imported">Imported %1$s</string>
+    <string name="text_editor_font_in_use">in fallback chain</string>
+    <string name="text_editor_grant_access_message">Select a folder in the system file picker, then tap \"Use this folder\" to allow editing files inside it.</string>
+    <string name="text_editor_grant_access_denied">Access not granted; the editor cannot start.</string>
+    <string name="text_editor_change_root_folder">Change root folder</string>
+    <string name="text_editor_open_single_file">Open single file…</string>
+    <string name="text_editor_new_file">New file</string>
+    <string name="text_editor_new_file_hint">File name</string>
+    <string name="text_editor_new_folder">New folder</string>
+    <string name="text_editor_new_folder_hint">Folder name</string>
+    <string name="text_editor_file_exists">File already exists: %1$s</string>
+    <string name="text_editor_dir_exists">Directory already exists: %1$s</string>
+    <string name="text_editor_file_created">Created %1$s</string>
+    <string name="text_editor_regex">Regex</string>
+    <string name="text_editor_low_memory_features_disabled">Low memory: some features disabled.</string>
+    <string name="text_editor_runtime_recovered">An editor error occurred. Some features were disabled to keep the app responsive.</string>
+    <string name="text_editor_tab">Tab</string>
+    <string name="text_editor_home">Home</string>
+    <string name="text_editor_end">End</string>
+    <string name="text_editor_left">Left</string>
+    <string name="text_editor_up">Up</string>
+    <string name="text_editor_down">Down</string>
+    <string name="text_editor_right">Right</string>
+    <string name="text_editor_yaml_check">YAML syntax check</string>
+    <string name="text_editor_yaml_error_on_save">YAML error at line %1$d, column %2$d:\n%3$s\n\nSave anyway?</string>
+</resources>
